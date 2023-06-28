@@ -1,7 +1,5 @@
 module github.com/faetools/module-money/exampleSite
 
-go 1.19
+go 1.20
 
-replace github.com/faetools/module-money => ../
-
-require github.com/faetools/module-money v0.0.0-00010101000000-000000000000 // indirect
+require github.com/faetools/module-money v0.0.0-20230628235605-0def806e53b8 // indirect
