@@ -1,0 +1,13 @@
+title: Example Money Site
+module:
+  imports:
+    - path: github.com/faetools/module-money
+security:
+  funcs:
+    getenv:
+    - ^HUGO_
+    - ^CI$
+    - ^OPENEXCHANGERATES_APP_ID$
+params:
+  money:
+    target: USD
