@@ -11,3 +11,7 @@ security:
 params:
   money:
     target: USD
+    # Units of each currency per US dollar. Leave rates out to fetch the latest with OPENEXCHANGERATES_APP_ID.
+    rates:
+      EUR: 0.85
+      USD: 1
