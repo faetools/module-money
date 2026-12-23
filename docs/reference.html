@@ -1,0 +1,71 @@
+<!-- raw HTML omitted -->
+<h1>Reference</h1>
+<p>The partials, shortcodes and render hooks of <code>github.com/faetools/module-money</code>, as their contracts document them.</p>
+<h2>Partials</h2>
+<ul>
+<li><a href="#moneystring">money/string</a> returns Amount in Currency as text: the amount in the number format of the current language, with two decimals unless it is whole, and the currency's symbol after it and a space or, for USD, right before it.</li>
+</ul>
+<h3>money/string</h3>
+<p>money/string returns Amount in Currency as text: the amount in the number
+format of the current language, with two decimals unless it is whole, and
+the currency's symbol after it and a space or, for USD, right before it.
+It fails for a currency it has no symbol for.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Amount</code></td>
+<td><code>float64</code></td>
+</tr>
+<tr>
+<td><code>Currency</code></td>
+<td><code>string</code></td>
+</tr>
+</tbody>
+</table>
+<p>Returns <code>string</code>.</p>
+<p>Defined in <a href="../layouts/partials/money/string.html"><code>layouts/partials/money/string.html</code></a>.</p>
+<h2>Shortcodes</h2>
+<ul>
+<li><a href="#money">money</a> writes amount in currency, as money/string writes it, followed by the amount converted to the site's target currency, params.money.target, USD by default, in parentheses, or, where replace is true, the converted amount alone, in a span for the module's script to convert again in the reader's browser.</li>
+</ul>
+<h3>money</h3>
+<p>money writes amount in currency, as money/string writes it, followed by the
+amount converted to the site's target currency, params.money.target, USD by
+default, in parentheses, or, where replace is true, the converted amount
+alone, in a span for the module's script to convert again in the reader's
+browser. It converts with params.money.rates, else the latest rates from
+Open Exchange Rates, and fails without either, or without a rate for either
+currency.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Position</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>amount</code></td>
+<td>0</td>
+<td><code>float64</code></td>
+</tr>
+<tr>
+<td><code>currency</code></td>
+<td>1</td>
+<td><code>string</code></td>
+</tr>
+<tr>
+<td><code>replace</code></td>
+<td></td>
+<td><code>bool</code>, optional</td>
+</tr>
+</tbody>
+</table>
+<p>Defined in <a href="../layouts/shortcodes/money.html"><code>layouts/shortcodes/money.html</code></a>.</p>
