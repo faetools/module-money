@@ -1,5 +1,7 @@
-The `money` shortcode writes an amount in its currency and, when that is not
-the site's target currency, the amount converted to it:
+---
+tagline: Prices in two currencies
+---
+A Hugo module for sites that name prices to readers elsewhere. Its `money` shortcode writes an amount in its currency and, when that is not the site's target currency, the amount converted to it:
 
 ```go-html-template
 Yes, that is {{< money 1000000 EUR >}}!

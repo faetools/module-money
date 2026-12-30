@@ -3,8 +3,9 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
-The `money` shortcode writes an amount in its currency and, when that is not
-the site's target currency, the amount converted to it:
+<h3 align="center">Prices in two currencies</h3>
+
+A Hugo module for sites that name prices to readers elsewhere. Its `money` shortcode writes an amount in its currency and, when that is not the site's target currency, the amount converted to it:
 
 ```go-html-template
 Yes, that is {{< money 1000000 EUR >}}!
@@ -42,3 +43,4 @@ security:
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
