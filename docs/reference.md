@@ -25,15 +25,15 @@ Defined in [`layouts/partials/money/string.html`](../layouts/partials/money/stri
 
 ## Shortcodes
 
-- [money](#money) writes amount in currency, as money/string writes it, followed by the amount converted to the site's target currency, params.money.target, USD by default, in parentheses, or, where replace is true, the converted amount alone, in a span for the module's script to convert again in the reader's browser.
+- [money](#money) writes amount in currency, as money/string writes it, followed by the amount converted to the site's target currency, params.money.target, USD by default, in parentheses, or, where replace is true, the converted amount alone, in a span of class money with the amount and currency it was given.
 
 ### money
 
 money writes amount in currency, as money/string writes it, followed by the
 amount converted to the site's target currency, params.money.target, USD by
 default, in parentheses, or, where replace is true, the converted amount
-alone, in a span for the module's script to convert again in the reader's
-browser. It converts with params.money.rates, else the latest rates from
+alone, in a span of class money with the amount and currency it was given.
+It converts with params.money.rates, else the latest rates from
 Open Exchange Rates, and fails without either, or without a rate for either
 currency.
 
